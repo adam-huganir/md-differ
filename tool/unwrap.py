@@ -49,9 +49,10 @@ def unwrap(text):
     return "\n".join(out) + "\n"
 
 
-for path in sys.argv[1:]:
-    with open(path, encoding="utf-8") as fh:
-        text = fh.read()
-    with open(path, "w", encoding="utf-8") as fh:
-        fh.write(unwrap(text))
-    print(f"unwrapped {path}")
+if __name__ == "__main__":
+    for path in sys.argv[1:]:
+        with open(path, encoding="utf-8") as fh:
+            text = fh.read()
+        with open(path, "w", encoding="utf-8") as fh:
+            fh.write(unwrap(text))
+        print(f"unwrapped {path}")

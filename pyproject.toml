@@ -1,0 +1,9 @@
+[project]
+name = "md-differ"
+version = "0.1.0"
+requires-python = ">=3.13"
+dependencies = [
+    "diff-match-patch>=20241021",
+    "rapidfuzz>=3.14.5",
+    "scipy>=1.18.0",
+]

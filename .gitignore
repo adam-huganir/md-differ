@@ -1,2 +1,5 @@
-tickets/
+tickets/*/diff.html
+_site/
 .idea/
+.venv/
+__pycache__/
